@@ -178,7 +178,7 @@ AI 可以辅助检索、解释公式、定位代码和处理重复工作。使�
 <a id="s01"></a>
 ### 01　先收藏几张“地图”，再选一条主线
 
-入门资料已经有不少很好的开源整理，没必要再造一份百科全书。下面这些更像地图，遇到新概念或需要找项目时回来查，不必四份都从头读完。
+入门资料已经有不少很好的开源整理，没必要再造一份百科全书。下面这些更像地图，遇到新概念或需要找项目时回来查，不必五份都从头读完。
 
 | 项目入口 | 我建议怎样用 |
 |---|---|
@@ -186,6 +186,7 @@ AI 可以辅助检索、解释公式、定位代码和处理重复工作。使�
 | [PKU EPIC Lab：embodied-ai-start](https://github.com/jiangranlv/embodied-ai-start) | 面向初学者的路线与实践入口，适合对照自己的背景，找出需要补的环节。 |
 | [Datawhale：every-embodied](https://github.com/datawhalechina/every-embodied) | 中文动手学习资料。希望跟着代码理解具身模型的同学，可以选一条教程完整做下来。 |
 | [Xbotics-Embodied-Guide](https://github.com/Xbotics-Embodied-AI-club/Xbotics-Embodied-Guide) | 作为课程、仿真与开源项目的补充索引，和前几份交叉查阅即可。 |
+| [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) | 视情况查阅。需要为 VLA 或机器人学习实验寻找仿真器、数据集与评测基准时，先按分类筛选候选，再核对原项目文档。 |
 
 #### 不必所有人走同一条路
 
